@@ -30,5 +30,14 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0070-climbing-stairs](https://github.com/VidushiGoel-1/LEETCODE/tree/main/0070-climbing-stairs/) | Easy |
 | [2119-a-number-after-a-double-reversal](https://github.com/VidushiGoel-1/LEETCODE/tree/main/2119-a-number-after-a-double-reversal/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0070-climbing-stairs](https://github.com/VidushiGoel-1/LEETCODE/tree/main/0070-climbing-stairs/) | Easy |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0070-climbing-stairs](https://github.com/VidushiGoel-1/LEETCODE/tree/main/0070-climbing-stairs/) | Easy |
 <!---LeetCode Topics End-->
