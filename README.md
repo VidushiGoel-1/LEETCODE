@@ -11,6 +11,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/VidushiGoel-1/LEETCODE/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [0242-valid-anagram](https://github.com/VidushiGoel-1/LEETCODE/tree/main/0242-valid-anagram/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -48,8 +49,10 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0217-contains-duplicate](https://github.com/VidushiGoel-1/LEETCODE/tree/main/0217-contains-duplicate/) | Easy |
+| [0242-valid-anagram](https://github.com/VidushiGoel-1/LEETCODE/tree/main/0242-valid-anagram/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0217-contains-duplicate](https://github.com/VidushiGoel-1/LEETCODE/tree/main/0217-contains-duplicate/) | Easy |
+| [0242-valid-anagram](https://github.com/VidushiGoel-1/LEETCODE/tree/main/0242-valid-anagram/) | Easy |
 <!---LeetCode Topics End-->
